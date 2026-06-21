@@ -6,6 +6,12 @@ import { getSite } from "@/lib/content-server";
 export default async function ContactPage() {
   const site = await getSite();
   const { contact, address, directors } = site;
+  const mapEmbedUrl = contact.googleMaps.startsWith("https://www.google.com/maps/search/?api=1&query=")
+    ? contact.googleMaps.replace(
+        "https://www.google.com/maps/search/?api=1&query=",
+        "https://www.google.com/maps?q="
+      ) + "&output=embed"
+    : null;
 
   return (
     <div className="bg-gradient-to-b from-beige to-white">
@@ -27,11 +33,34 @@ export default async function ContactPage() {
                 <br />
                 {address.city}, {address.state}, {address.country}
               </p>
-              <PlaceholderField
-                label="Google Maps"
-                value={contact.googleMaps}
-                className="mt-4"
-              />
+              {mapEmbedUrl ? (
+                <>
+                  <div className="mt-6 overflow-hidden rounded-3xl border border-beige-dark shadow-sm">
+                    <iframe
+                      src={mapEmbedUrl}
+                      title="Office location"
+                      className="h-72 w-full border-0"
+                      allowFullScreen
+                      loading="lazy"
+                      referrerPolicy="no-referrer-when-downgrade"
+                    />
+                  </div>
+                  <a
+                    href={contact.googleMaps}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-4 inline-flex items-center rounded-full border border-beige-dark bg-beige px-5 py-3 text-sm font-semibold text-foreground transition hover:border-gold hover:text-gold"
+                  >
+                    View on Google Maps
+                  </a>
+                </>
+              ) : (
+                <PlaceholderField
+                  label="Google Maps"
+                  value={contact.googleMaps}
+                  className="mt-4"
+                />
+              )}
             </div>
 
             <div className="rounded-2xl border border-beige-dark bg-white p-8 shadow-sm">
@@ -80,13 +109,20 @@ export default async function ContactPage() {
 
           <div className="rounded-2xl border border-beige-dark bg-white p-8 shadow-sm">
             <h3 className="font-serif text-xl font-semibold">Send an Inquiry</h3>
-            <form className="mt-6 space-y-4" action="#" method="post">
+            <form
+              className="mt-6 space-y-4"
+              action="https://formspree.io/f/xzdlpwzz"
+              method="POST"
+            >
+              <input type="hidden" name="_subject" value="New inquiry from NextIQ website" />
+              <input type="hidden" name="_captcha" value="false" />
               <div>
                 <label className="text-xs font-semibold tracking-wider text-grey uppercase">
                   Full Name
                 </label>
                 <input
                   type="text"
+                  name="name"
                   placeholder="Your name"
                   className="mt-1 w-full rounded-lg border border-beige-dark px-4 py-3 text-sm outline-none focus:border-gold"
                 />
@@ -97,6 +133,7 @@ export default async function ContactPage() {
                 </label>
                 <input
                   type="tel"
+                  name="phone"
                   placeholder="+91 XXXXX XXXXX"
                   className="mt-1 w-full rounded-lg border border-beige-dark px-4 py-3 text-sm outline-none focus:border-gold"
                 />
@@ -105,7 +142,10 @@ export default async function ContactPage() {
                 <label className="text-xs font-semibold tracking-wider text-grey uppercase">
                   Project Type
                 </label>
-                <select className="mt-1 w-full rounded-lg border border-beige-dark px-4 py-3 text-sm outline-none focus:border-gold">
+                <select
+                  name="projectType"
+                  className="mt-1 w-full rounded-lg border border-beige-dark px-4 py-3 text-sm outline-none focus:border-gold"
+                >
                   <option>Residential — Apartment</option>
                   <option>Residential — Villa</option>
                   <option>Modular Kitchen</option>
@@ -120,6 +160,7 @@ export default async function ContactPage() {
                   Message
                 </label>
                 <textarea
+                  name="message"
                   rows={4}
                   placeholder="Tell us about your project..."
                   className="mt-1 w-full rounded-lg border border-beige-dark px-4 py-3 text-sm outline-none focus:border-gold"

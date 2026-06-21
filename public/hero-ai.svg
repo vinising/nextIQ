@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#fff9f1" />
+      <stop offset="100%" stop-color="#f8e8d8" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#fff" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#fff" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="1500" fill="url(#bg)" rx="80" ry="80" />
+  <rect x="120" y="90" width="960" height="340" rx="40" fill="#d8b18b" />
+  <rect x="180" y="160" width="780" height="220" rx="28" fill="#f6e3cf" />
+  <rect x="240" y="220" width="600" height="120" rx="18" fill="#ffffff" opacity="0.9" />
+  <circle cx="990" cy="200" r="90" fill="#ffdd96" />
+  <path d="M120 430 h960 v720 a48 48 0 0 1 -48 48 h-864 a48 48 0 0 1 -48 -48 z" fill="#ffffff" />
+  <path d="M220 530 h760 v420 h-760 z" fill="#f3e2d0" />
+  <rect x="260" y="580" width="120" height="160" rx="16" fill="#b88a6d" />
+  <rect x="420" y="580" width="120" height="160" rx="16" fill="#e0c6b2" />
+  <rect x="580" y="580" width="380" height="160" rx="16" fill="#d6ae8f" />
+  <rect x="260" y="770" width="700" height="180" rx="20" fill="#f9f2ec" />
+  <path d="M260 770 c0 40 0 80 40 80 h620 c40 0 40 -40 40 -80" fill="#e5d0be" opacity="0.65" />
+  <rect x="320" y="830" width="260" height="20" rx="10" fill="#f0d6bf" />
+  <rect x="620" y="830" width="140" height="20" rx="10" fill="#f0d6bf" />
+  <rect x="320" y="900" width="180" height="18" rx="9" fill="#d9b299" />
+  <rect x="520" y="900" width="200" height="18" rx="9" fill="#d9b299" />
+  <path d="M240 430 l180 -160 l280 120 l200 -80 l180 140" fill="none" stroke="#c1865d" stroke-width="36" stroke-linecap="round" />
+  <path d="M240 430 l180 -160 l280 120 l200 -80 l180 140" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" opacity="0.6" />
+  <rect x="320" y="1080" width="560" height="220" rx="40" fill="#c5a980" />
+  <rect x="360" y="1120" width="480" height="120" rx="30" fill="#ffffff" opacity="0.9" />
+  <path d="M360 1180 h480" stroke="#b58b5a" stroke-width="18" stroke-linecap="round" />
+  <path d="M380 1110 h120" stroke="#b58b5a" stroke-width="14" stroke-linecap="round" />
+  <path d="M740 1110 h80" stroke="#b58b5a" stroke-width="14" stroke-linecap="round" />
+  <path d="M420 1240 h300" stroke="#b58b5a" stroke-width="18" stroke-linecap="round" />
+  <path d="M700 1120 c40 20 60 65 40 105 c-12 22 -42 32 -70 30" fill="#b58b5a" opacity="0.9" />
+  <rect x="160" y="460" width="40" height="200" rx="20" fill="#ffe2b8" />
+  <rect x="180" y="520" width="70" height="40" rx="20" fill="#c1865d" />
+  <path d="M120 100 h960 v860 h-960 z" fill="url(#light)" opacity="0.35" />
+  <text x="120" y="1460" font-family="Inter, sans-serif" font-size="58" fill="#7d5a40" font-weight="700">Sunlit Indian Home Interior</text>
+  <text x="120" y="1520" font-family="Inter, sans-serif" font-size="36" fill="#7d5a40">AI-generated hero</text>
+</svg>

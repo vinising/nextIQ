@@ -3,7 +3,7 @@
   "tagline": "Transforming Spaces into Experiences",
   "brandLine": "DESIGN | EXECUTE | ELEVATE",
   "industry": "Interior Design & Turnkey Interior Execution",
-  "aboutImage": "[UPLOAD ABOUT SECTION IMAGE HERE]",
+  "aboutImage": "/images/design-team.jpg",
   "address": {
     "line1": "Unit 101, Oxford Towers",
     "line2": "139/88, HAL Old Airport Road, Kodihalli",
@@ -30,9 +30,9 @@
     }
   ],
   "contact": {
-    "email": "[INSERT EMAIL HERE]",
+    "email": "support@nextiqinteriors.com",
     "website": "[INSERT WEBSITE URL HERE]",
-    "googleMaps": "[INSERT GOOGLE MAPS LINK HERE]",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Unit+101+Oxford+Towers+139%2F88+HAL+Old+Airport+Road+Kodihalli+Bengaluru+Karnataka+India",
     "social": {
       "instagram": "[INSERT INSTAGRAM URL HERE]",
       "facebook": "[INSERT FACEBOOK URL HERE]",

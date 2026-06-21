@@ -71,23 +71,15 @@ export function Hero({ site }: { site: SiteData }) {
           transition={{ duration: 0.7, delay: 0.15 }}
           className="relative"
         >
-          <div className="placeholder-border aspect-[4/5] overflow-hidden rounded-2xl shadow-2xl lg:aspect-square">
-            <div className="flex h-full flex-col items-center justify-center bg-gradient-to-br from-beige to-white p-8 text-center">
-              <Image
-                src="/logo.jpeg"
-                alt="NextIQ Interiors Logo"
-                width={200}
-                height={200}
-                className="mb-6 rounded-xl shadow-lg"
-                priority
-              />
-              <p className="text-xs font-medium tracking-wider text-gold uppercase">
-                [HERO BANNER IMAGE — Bright luxury living room]
-              </p>
-              <p className="mt-2 max-w-xs text-xs text-grey">
-                Replace with AI-generated hero: sunlit modern Indian home interior
-              </p>
-            </div>
+          <div className="aspect-[4/5] overflow-hidden rounded-2xl shadow-2xl lg:aspect-square">
+            <Image
+              src="/images/hero1.png"
+              alt="Sunlit modern Indian home interior"
+              width={900}
+              height={1125}
+              className="h-full w-full object-cover"
+              priority
+            />
           </div>
           <div className="absolute -bottom-4 -left-4 rounded-xl bg-white px-4 py-3 shadow-lg">
             <p className="text-xs text-grey">Trusted in</p>
