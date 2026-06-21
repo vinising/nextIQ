@@ -3,8 +3,8 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { ContentInline } from "@/components/edit/ContentField";
 import { getSite } from "@/lib/content-server";
 
-export function ContactCTA() {
-  const site = getSite();
+export async function ContactCTA() {
+  const site = await getSite();
 
   return (
     <section id="contact-cta" className="section-padding bg-gradient-to-br from-sky/20 via-beige to-white">
@@ -34,8 +34,8 @@ export function ContactCTA() {
   );
 }
 
-export function ThankYouCTA() {
-  const site = getSite();
+export async function ThankYouCTA() {
+  const site = await getSite();
 
   return (
     <section className="section-padding bg-gradient-to-br from-gold/15 via-beige to-sky/20">

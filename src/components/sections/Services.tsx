@@ -2,8 +2,8 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { ContentInline } from "@/components/edit/ContentField";
 import { getServices } from "@/lib/content-server";
 
-export function Services() {
-  const { categories } = getServices();
+export async function Services() {
+  const { categories } = await getServices();
 
   return (
     <section id="services" className="section-padding bg-gradient-to-b from-beige to-white">

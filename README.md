@@ -55,6 +55,44 @@ npm run build
 npm start
 ```
 
+## Deploy on Vercel
+
+The site is hosted on [Vercel](https://vercel.com) with Git integration from [github.com/vinising/nextIQ](https://github.com/vinising/nextIQ). Pushes to `main` deploy to production; other branches get preview URLs.
+
+### First-time setup
+
+1. Import the repo at [vercel.com/new](https://vercel.com/new) (use your **personal** GitHub account).
+2. Framework: **Next.js** (auto-detected).
+3. Add environment variables (Production + Preview):
+   - `ADMIN_SECRET` — password for `/admin`
+4. Deploy, then enable **Blob** storage (Project → Storage → Blob). This adds `BLOB_READ_WRITE_TOKEN` automatically.
+5. Seed existing content to Blob (one-time):
+
+```bash
+npx vercel login
+npx vercel link
+npx vercel env pull .env.local
+npm run seed-blob
+```
+
+### Environment variables
+
+| Variable | Required | Purpose |
+|----------|----------|---------|
+| `ADMIN_SECRET` | Production | Password for `/admin` |
+| `BLOB_READ_WRITE_TOKEN` | Production | Persists admin JSON + media edits (auto-set when Blob is linked) |
+
+Copy [`.env.example`](.env.example) to `.env.local` for local development. Without `BLOB_READ_WRITE_TOKEN`, admin writes to `content/` and `public/uploads/` on disk.
+
+### Local Vercel CLI (optional)
+
+```bash
+npx vercel login
+npx vercel link
+npx vercel env pull .env.local
+npx vercel --prod   # manual production deploy
+```
+
 ## Brand
 
 - **Tagline:** Transforming Spaces into Experiences

@@ -9,8 +9,8 @@ export interface DeckSlide {
   cta?: string;
 }
 
-export function getDeckSlides(): DeckSlide[] {
-  const site = getSite();
+export async function getDeckSlides(): Promise<DeckSlide[]> {
+  const site = await getSite();
 
   return [
   {

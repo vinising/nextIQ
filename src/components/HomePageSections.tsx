@@ -15,8 +15,8 @@ import { Team } from "@/components/sections/Team";
 import { ContactCTA, ThankYouCTA } from "@/components/sections/ContactCTA";
 import { getSite } from "@/lib/content-server";
 
-export function HomePageSections() {
-  const site = getSite();
+export async function HomePageSections() {
+  const site = await getSite();
 
   return (
     <>

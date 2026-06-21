@@ -10,9 +10,9 @@ export const metadata = {
   description: "20-slide company profile for NextIQ Interiors Pvt. Ltd.",
 };
 
-export default function DeckPage() {
-  const site = getSite();
-  const deckSlides = getDeckSlides();
+export default async function DeckPage() {
+  const site = await getSite();
+  const deckSlides = await getDeckSlides();
 
   return (
     <div className="deck-root min-h-full bg-beige">

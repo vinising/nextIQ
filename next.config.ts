@@ -10,6 +10,12 @@ const nextConfig: NextConfig = {
         pathname: "/logo.jpeg",
       },
     ],
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "*.public.blob.vercel-storage.com",
+      },
+    ],
   },
 };
 

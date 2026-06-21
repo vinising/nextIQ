@@ -2,10 +2,9 @@ import { NextRequest, NextResponse } from "next/server";
 import { isAdminAuthenticated } from "@/lib/admin-auth";
 import {
   isContentFileName,
-  readContentFile,
-  writeContentFile,
   type ContentFileName,
-} from "@/lib/content-fs";
+} from "@/lib/content-files";
+import { readContentFile, writeContentFile } from "@/lib/content-store";
 
 type RouteContext = { params: Promise<{ file: string }> };
 
@@ -19,7 +18,7 @@ export async function GET(_request: NextRequest, context: RouteContext) {
     return NextResponse.json({ error: "Unknown content file" }, { status: 404 });
   }
 
-  return NextResponse.json(readContentFile(file as ContentFileName));
+  return NextResponse.json(await readContentFile(file as ContentFileName));
 }
 
 export async function PUT(request: NextRequest, context: RouteContext) {
@@ -34,7 +33,7 @@ export async function PUT(request: NextRequest, context: RouteContext) {
 
   try {
     const body = await request.json();
-    writeContentFile(file as ContentFileName, body);
+    await writeContentFile(file as ContentFileName, body);
     return NextResponse.json({ ok: true });
   } catch {
     return NextResponse.json({ error: "Invalid JSON body" }, { status: 400 });

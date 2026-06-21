@@ -1,9 +1,7 @@
-import fs from "fs";
 import path from "path";
 import { NextRequest, NextResponse } from "next/server";
 import { isAdminAuthenticated } from "@/lib/admin-auth";
-
-const UPLOADS_DIR = path.join(process.cwd(), "public", "uploads");
+import { uploadMedia } from "@/lib/content-store";
 
 const ALLOWED_EXTENSIONS = new Set([
   ".jpg",
@@ -37,10 +35,7 @@ export async function POST(request: NextRequest) {
     return NextResponse.json({ error: "No files provided" }, { status: 400 });
   }
 
-  const destRoot = path.join(UPLOADS_DIR, targetDir);
-  fs.mkdirSync(destRoot, { recursive: true });
-
-  const savedPaths: string[] = [];
+  const uploadInputs = [];
 
   for (const file of files) {
     const relativePath = String(formData.get(`path:${file.name}`) ?? file.name);
@@ -58,25 +53,19 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    const destPath = path.join(destRoot, safeRelative);
-    const resolved = path.resolve(destPath);
-    if (!resolved.startsWith(path.resolve(destRoot))) {
-      return NextResponse.json({ error: "Invalid file path" }, { status: 400 });
-    }
-
-    fs.mkdirSync(path.dirname(destPath), { recursive: true });
-    const buffer = Buffer.from(await file.arrayBuffer());
-    fs.writeFileSync(destPath, buffer);
-
-    savedPaths.push(`/uploads/${targetDir}/${safeRelative}`);
+    uploadInputs.push({
+      name: file.name,
+      buffer: Buffer.from(await file.arrayBuffer()),
+      contentType: file.type,
+      relativePath: safeRelative,
+    });
   }
 
-  const folderPath = `/uploads/${targetDir}/`;
-  const primaryPath = savedPaths[0] ?? folderPath;
-
-  return NextResponse.json({
-    path: files.length === 1 ? primaryPath : folderPath,
-    paths: savedPaths,
-    folderPath,
-  });
+  try {
+    const result = await uploadMedia(uploadInputs, targetDir);
+    return NextResponse.json(result);
+  } catch (error) {
+    const message = error instanceof Error ? error.message : "Upload failed";
+    return NextResponse.json({ error: message }, { status: 400 });
+  }
 }

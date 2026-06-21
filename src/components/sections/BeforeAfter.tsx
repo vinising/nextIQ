@@ -3,8 +3,8 @@ import { ContentField } from "@/components/edit/ContentField";
 import { ContentMedia } from "@/components/edit/ContentMedia";
 import { getPortfolio } from "@/lib/content-server";
 
-export function BeforeAfter() {
-  const { beforeAfter } = getPortfolio();
+export async function BeforeAfter() {
+  const { beforeAfter } = await getPortfolio();
 
   return (
     <section id="before-after" className="section-padding bg-beige">

@@ -7,7 +7,7 @@ import {
   isAdminAuthenticated,
   isAdminEnabled,
 } from "@/lib/admin-auth";
-import { readAllContent } from "@/lib/content-fs";
+import { readAllContent } from "@/lib/content-store";
 
 export const metadata: Metadata = {
   title: "Edit Site | NextIQ Interiors",
@@ -34,7 +34,7 @@ export default async function AdminPage() {
   }
 
   return (
-    <AdminShell initialContent={readAllContent()}>
+    <AdminShell initialContent={await readAllContent()}>
       <HomePageSections />
     </AdminShell>
   );

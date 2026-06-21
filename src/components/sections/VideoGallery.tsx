@@ -4,8 +4,8 @@ import { ContentMedia } from "@/components/edit/ContentMedia";
 import { ContentQR } from "@/components/edit/ContentQR";
 import { getVideos } from "@/lib/content-server";
 
-export function VideoGallery() {
-  const { videos } = getVideos();
+export async function VideoGallery() {
+  const { videos } = await getVideos();
 
   return (
     <section id="videos" className="section-padding bg-white">

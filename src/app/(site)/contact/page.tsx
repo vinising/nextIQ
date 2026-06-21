@@ -3,8 +3,8 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { PlaceholderField } from "@/components/ui/PlaceholderField";
 import { getSite } from "@/lib/content-server";
 
-export default function ContactPage() {
-  const site = getSite();
+export default async function ContactPage() {
+  const site = await getSite();
   const { contact, address, directors } = site;
 
   return (

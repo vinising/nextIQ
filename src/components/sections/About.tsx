@@ -3,8 +3,8 @@ import { ContentInline } from "@/components/edit/ContentField";
 import { ContentMedia } from "@/components/edit/ContentMedia";
 import { getSite } from "@/lib/content-server";
 
-export function About() {
-  const site = getSite();
+export async function About() {
+  const site = await getSite();
 
   return (
     <section id="about" className="section-padding bg-white">

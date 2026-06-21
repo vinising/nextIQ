@@ -6,9 +6,11 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "seed-blob": "node --env-file=.env.local scripts/seed-blob.mjs"
   },
   "dependencies": {
+    "@vercel/blob": "^2.4.1",
     "framer-motion": "^12.40.0",
     "next": "16.2.9",
     "qrcode.react": "^4.2.0",

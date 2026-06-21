@@ -45,14 +45,14 @@ function ProjectCard({
   );
 }
 
-export function Portfolio({
+export async function Portfolio({
   showHeading = true,
   showFullPortfolioLink = true,
 }: {
   showHeading?: boolean;
   showFullPortfolioLink?: boolean;
 }) {
-  const { sections, photoCategories } = getPortfolio();
+  const { sections, photoCategories } = await getPortfolio();
 
   return (
     <section id="portfolio" className="section-padding bg-beige">

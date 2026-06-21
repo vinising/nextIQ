@@ -2,8 +2,8 @@ import Link from "next/link";
 import { ContentInline } from "@/components/edit/ContentField";
 import { getSite } from "@/lib/content-server";
 
-export function Footer() {
-  const site = getSite();
+export async function Footer() {
+  const site = await getSite();
 
   return (
     <footer className="border-t border-beige-dark bg-beige">

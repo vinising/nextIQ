@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { isAdminAuthenticated } from "@/lib/admin-auth";
-import { CONTENT_FILES, readAllContent } from "@/lib/content-fs";
+import { CONTENT_FILES } from "@/lib/content-files";
+import { readAllContent } from "@/lib/content-store";
 
 export async function GET() {
   if (!(await isAdminAuthenticated())) {
@@ -9,6 +10,6 @@ export async function GET() {
 
   return NextResponse.json({
     files: CONTENT_FILES,
-    content: readAllContent(),
+    content: await readAllContent(),
   });
 }

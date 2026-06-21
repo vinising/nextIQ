@@ -2,8 +2,8 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { ContentField } from "@/components/edit/ContentField";
 import { getTestimonials } from "@/lib/content-server";
 
-export function Testimonials() {
-  const { items } = getTestimonials();
+export async function Testimonials() {
+  const { items } = await getTestimonials();
 
   return (
     <section id="testimonials" className="section-padding bg-gradient-to-b from-beige to-white">
