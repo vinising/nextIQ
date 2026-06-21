@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "id": "t1",
+      "quote": "[INSERT CLIENT TESTIMONIAL #1 HERE]",
+      "client": "[INSERT CLIENT NAME HERE]",
+      "project": "[INSERT PROJECT TYPE HERE]",
+      "location": "[INSERT PROJECT LOCATION HERE]"
+    },
+    {
+      "id": "t2",
+      "quote": "[INSERT CLIENT TESTIMONIAL #2 HERE]",
+      "client": "[INSERT CLIENT NAME HERE]",
+      "project": "[INSERT PROJECT TYPE HERE]",
+      "location": "[INSERT PROJECT LOCATION HERE]"
+    },
+    {
+      "id": "t3",
+      "quote": "[INSERT CLIENT TESTIMONIAL #3 HERE]",
+      "client": "[INSERT CLIENT NAME HERE]",
+      "project": "[INSERT PROJECT TYPE HERE]",
+      "location": "[INSERT PROJECT LOCATION HERE]"
+    }
+  ]
+}

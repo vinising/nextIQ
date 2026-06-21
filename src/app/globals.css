@@ -2,25 +2,65 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #1a1a1a;
+  --beige: #f5f0e8;
+  --beige-dark: #e8dfd0;
+  --wood: #c4a882;
+  --gold: #c9a962;
+  --gold-dark: #b8956a;
+  --sky: #a8d8ea;
+  --sky-dark: #7ec8e3;
+  --grey: #6b7280;
+  --green: #6b9e78;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-beige: var(--beige);
+  --color-beige-dark: var(--beige-dark);
+  --color-wood: var(--wood);
+  --color-gold: var(--gold);
+  --color-gold-dark: var(--gold-dark);
+  --color-sky: var(--sky);
+  --color-sky-dark: var(--sky-dark);
+  --color-grey: var(--grey);
+  --color-green: var(--green);
+  --font-sans: var(--font-dm-sans);
+  --font-serif: var(--font-cormorant);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
   }
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-dm-sans), system-ui, sans-serif;
+}
+
+.font-serif {
+  font-family: var(--font-cormorant), Georgia, serif;
+}
+
+.text-gold-gradient {
+  background: linear-gradient(135deg, var(--gold) 0%, var(--gold-dark) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.section-padding {
+  @apply px-6 py-20 md:px-12 lg:px-20 lg:py-28;
+}
+
+.placeholder-border {
+  @apply border-2 border-dashed border-gold/50 bg-beige/50;
 }

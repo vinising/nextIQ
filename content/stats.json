@@ -1,0 +1,8 @@
+{
+  "stats": [
+    { "label": "Projects Completed", "value": "[PROJECTS COMPLETED]", "suffix": "+" },
+    { "label": "Happy Clients", "value": "[HAPPY CLIENTS]", "suffix": "+" },
+    { "label": "Years of Excellence", "value": "[YEARS EXPERIENCE]", "suffix": "+" },
+    { "label": "Sq. Ft. Delivered", "value": "[SQ FT DELIVERED]", "suffix": "+" }
+  ]
+}

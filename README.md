@@ -1,36 +1,62 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# NextIQ Interiors — Marketing Website
 
-## Getting Started
+Premium interior design & turnkey execution company profile for **NextIQ Interiors Pvt. Ltd.** (Bengaluru).
 
-First, run the development server:
+## Quick start
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Project structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Path | Purpose |
+|------|---------|
+| `src/app/` | Next.js pages (home, contact, portfolio) |
+| `src/components/sections/` | Marketing sections (maps to 20-slide deck) |
+| `content/*.json` | Editable content & placeholders |
+| `/admin` | Content admin UI (JSON + media uploads) |
+| `prd/` | Product spec, image prompts, deck slide copy |
+| `public/logo.jpeg` | Company logo |
 
-## Learn More
+## Updating content
 
-To learn more about Next.js, take a look at the following resources:
+Edit JSON files in `content/`:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- `site.json` — company info, directors, contact placeholders
+- `portfolio.json` — project photo placeholders
+- `videos.json` — video gallery with Drive/YouTube/QR placeholders
+- `services.json`, `testimonials.json`, `stats.json`
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Replace `[INSERT ... HERE]` placeholders with real data, photos, and links — or use **`/admin`** to edit all content JSON and upload files/folders from your computer.
 
-## Deploy on Vercel
+### Content admin
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Open [http://localhost:3000/admin](http://localhost:3000/admin) during development. You’ll see the **same single-page site** with a sticky **Edit mode** bar — click any placeholder field to edit in place, hover media areas to upload files/folders, then **Save all**.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Pitch deck
+
+Full slide-by-slide copy, speaker notes, and image prompts:
+
+- `prd/deck-content/slide-01-cover.md` … `slide-20-thank-you.md`
+- `prd/image-prompts.md` — AI image prompts for Midjourney, DALL-E, Canva AI, Firefly
+- `prd/deck-export.md` — PDF / Canva / PowerPoint export instructions
+- **`/deck`** — Print-ready 20-slide browser view (Print → Save as PDF)
+
+Export to Canva/PPT/PDF using content from `prd/deck-content/`.
+
+## Build
+
+```bash
+npm run build
+npm start
+```
+
+## Brand
+
+- **Tagline:** Transforming Spaces into Experiences
+- **Brand line:** DESIGN | EXECUTE | ELEVATE
+- **Theme:** Bright, happy, premium (not dark luxury)

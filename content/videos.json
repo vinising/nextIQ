@@ -1,0 +1,74 @@
+{
+  "videos": [
+    {
+      "id": "vw-1",
+      "title": "Video Walkthrough #1",
+      "description": "[INSERT SHORT DESCRIPTION HERE — e.g., Luxury villa living and dining tour]",
+      "thumbnail": "[THUMBNAIL PLACEHOLDER]",
+      "driveLink": "[INSERT GOOGLE DRIVE LINK HERE]",
+      "youtubeLink": "[INSERT YOUTUBE LINK HERE]",
+      "qrCode": "[INSERT QR CODE HERE]",
+      "videoFolder": "[UPLOAD PROJECT VIDEO FOLDER HERE]"
+    },
+    {
+      "id": "vw-2",
+      "title": "Video Walkthrough #2",
+      "description": "[INSERT SHORT DESCRIPTION HERE]",
+      "thumbnail": "[THUMBNAIL PLACEHOLDER]",
+      "driveLink": "[INSERT GOOGLE DRIVE LINK HERE]",
+      "youtubeLink": "[INSERT YOUTUBE LINK HERE]",
+      "qrCode": "[INSERT QR CODE HERE]",
+      "videoFolder": "[UPLOAD PROJECT VIDEO FOLDER HERE]"
+    },
+    {
+      "id": "vw-3",
+      "title": "Video Walkthrough #3",
+      "description": "[INSERT SHORT DESCRIPTION HERE]",
+      "thumbnail": "[THUMBNAIL PLACEHOLDER]",
+      "driveLink": "[INSERT GOOGLE DRIVE LINK HERE]",
+      "youtubeLink": "[INSERT YOUTUBE LINK HERE]",
+      "qrCode": "[INSERT QR CODE HERE]",
+      "videoFolder": "[UPLOAD PROJECT VIDEO FOLDER HERE]"
+    },
+    {
+      "id": "ct-1",
+      "title": "Client Testimonial Video #1",
+      "description": "[INSERT SHORT DESCRIPTION HERE]",
+      "thumbnail": "[THUMBNAIL PLACEHOLDER]",
+      "driveLink": "[INSERT GOOGLE DRIVE LINK HERE]",
+      "youtubeLink": "[INSERT YOUTUBE LINK HERE]",
+      "qrCode": "[INSERT QR CODE HERE]",
+      "videoFolder": "[UPLOAD PROJECT VIDEO FOLDER HERE]"
+    },
+    {
+      "id": "ct-2",
+      "title": "Client Testimonial Video #2",
+      "description": "[INSERT SHORT DESCRIPTION HERE]",
+      "thumbnail": "[THUMBNAIL PLACEHOLDER]",
+      "driveLink": "[INSERT GOOGLE DRIVE LINK HERE]",
+      "youtubeLink": "[INSERT YOUTUBE LINK HERE]",
+      "qrCode": "[INSERT QR CODE HERE]",
+      "videoFolder": "[UPLOAD PROJECT VIDEO FOLDER HERE]"
+    },
+    {
+      "id": "sp-1",
+      "title": "Site Progress Video",
+      "description": "[INSERT SHORT DESCRIPTION HERE — e.g., Turnkey execution timelapse]",
+      "thumbnail": "[THUMBNAIL PLACEHOLDER]",
+      "driveLink": "[INSERT GOOGLE DRIVE LINK HERE]",
+      "youtubeLink": "[INSERT YOUTUBE LINK HERE]",
+      "qrCode": "[INSERT QR CODE HERE]",
+      "videoFolder": "[UPLOAD PROJECT VIDEO FOLDER HERE]"
+    },
+    {
+      "id": "ba-v",
+      "title": "Before & After Transformation Video",
+      "description": "[INSERT SHORT DESCRIPTION HERE]",
+      "thumbnail": "[THUMBNAIL PLACEHOLDER]",
+      "driveLink": "[INSERT GOOGLE DRIVE LINK HERE]",
+      "youtubeLink": "[INSERT YOUTUBE LINK HERE]",
+      "qrCode": "[INSERT QR CODE HERE]",
+      "videoFolder": "[UPLOAD PROJECT VIDEO FOLDER HERE]"
+    }
+  ]
+}

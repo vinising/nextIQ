@@ -1,0 +1,175 @@
+{
+  "sections": [
+    {
+      "id": "residential",
+      "title": "Residential Interior Portfolio",
+      "description": "Curated homes that blend aesthetics with everyday comfort.",
+      "projects": [
+        {
+          "id": "res-1",
+          "name": "[INSERT PROJECT NAME HERE]",
+          "client": "[INSERT CLIENT NAME HERE]",
+          "location": "[INSERT PROJECT LOCATION HERE]",
+          "size": "[INSERT PROJECT SIZE HERE]",
+          "cost": "[INSERT PROJECT COST HERE]",
+          "completed": "[INSERT PROJECT COMPLETION DATE HERE]",
+          "category": "Living Room",
+          "photoFolder": "/uploads/portfolio-sections0-projects0-photoFolder/",
+          "driveLink": "[INSERT GOOGLE DRIVE LINK HERE]",
+          "qrCode": "[INSERT QR CODE HERE]"
+        },
+        {
+          "id": "res-2",
+          "name": "[INSERT PROJECT NAME HERE]",
+          "client": "[INSERT CLIENT NAME HERE]",
+          "location": "[INSERT PROJECT LOCATION HERE]",
+          "size": "[INSERT PROJECT SIZE HERE]",
+          "cost": "[INSERT PROJECT COST HERE]",
+          "completed": "[INSERT PROJECT COMPLETION DATE HERE]",
+          "category": "Bedroom",
+          "photoFolder": "[UPLOAD PROJECT PHOTO FOLDER HERE]",
+          "driveLink": "[INSERT GOOGLE DRIVE LINK HERE]",
+          "qrCode": "[INSERT QR CODE HERE]"
+        }
+      ]
+    },
+    {
+      "id": "living-room",
+      "title": "Living Room Showcase",
+      "description": "Spacious, light-filled living rooms designed for connection and calm.",
+      "projects": [
+        {
+          "id": "lr-1",
+          "name": "[INSERT PROJECT NAME HERE]",
+          "client": "[INSERT CLIENT NAME HERE]",
+          "location": "[INSERT PROJECT LOCATION HERE]",
+          "size": "[INSERT PROJECT SIZE HERE]",
+          "cost": "[INSERT PROJECT COST HERE]",
+          "completed": "[INSERT PROJECT COMPLETION DATE HERE]",
+          "category": "Living Room Photos",
+          "photoFolder": "[UPLOAD PROJECT PHOTO FOLDER HERE]",
+          "driveLink": "[INSERT GOOGLE DRIVE LINK HERE]",
+          "qrCode": "[INSERT QR CODE HERE]"
+        },
+        {
+          "id": "lr-2",
+          "name": "[INSERT PROJECT NAME HERE]",
+          "client": "[INSERT CLIENT NAME HERE]",
+          "location": "[INSERT PROJECT LOCATION HERE]",
+          "size": "[INSERT PROJECT SIZE HERE]",
+          "cost": "[INSERT PROJECT COST HERE]",
+          "completed": "[INSERT PROJECT COMPLETION DATE HERE]",
+          "category": "Living Room Photos",
+          "photoFolder": "[UPLOAD PROJECT PHOTO FOLDER HERE]",
+          "driveLink": "[INSERT GOOGLE DRIVE LINK HERE]",
+          "qrCode": "[INSERT QR CODE HERE]"
+        }
+      ]
+    },
+    {
+      "id": "bedroom",
+      "title": "Bedroom Showcase",
+      "description": "Restful retreats with bespoke storage and refined finishes.",
+      "projects": [
+        {
+          "id": "br-1",
+          "name": "[INSERT PROJECT NAME HERE]",
+          "client": "[INSERT CLIENT NAME HERE]",
+          "location": "[INSERT PROJECT LOCATION HERE]",
+          "size": "[INSERT PROJECT SIZE HERE]",
+          "cost": "[INSERT PROJECT COST HERE]",
+          "completed": "[INSERT PROJECT COMPLETION DATE HERE]",
+          "category": "Bedroom Photos",
+          "photoFolder": "[UPLOAD PROJECT PHOTO FOLDER HERE]",
+          "driveLink": "[INSERT GOOGLE DRIVE LINK HERE]",
+          "qrCode": "[INSERT QR CODE HERE]"
+        }
+      ]
+    },
+    {
+      "id": "kitchen",
+      "title": "Modular Kitchen Showcase",
+      "description": "Functional, elegant kitchens tailored to how you live and cook.",
+      "projects": [
+        {
+          "id": "kt-1",
+          "name": "[INSERT PROJECT NAME HERE]",
+          "client": "[INSERT CLIENT NAME HERE]",
+          "location": "[INSERT PROJECT LOCATION HERE]",
+          "size": "[INSERT PROJECT SIZE HERE]",
+          "cost": "[INSERT PROJECT COST HERE]",
+          "completed": "[INSERT PROJECT COMPLETION DATE HERE]",
+          "category": "Kitchen Photos",
+          "photoFolder": "[UPLOAD PROJECT PHOTO FOLDER HERE]",
+          "driveLink": "[INSERT GOOGLE DRIVE LINK HERE]",
+          "qrCode": "[INSERT QR CODE HERE]"
+        }
+      ]
+    },
+    {
+      "id": "commercial",
+      "title": "Commercial & Office Portfolio",
+      "description": "Workspaces and retail environments that elevate brand and productivity.",
+      "projects": [
+        {
+          "id": "com-1",
+          "name": "[INSERT PROJECT NAME HERE]",
+          "client": "[INSERT CLIENT NAME HERE]",
+          "location": "[INSERT PROJECT LOCATION HERE]",
+          "size": "[INSERT PROJECT SIZE HERE]",
+          "cost": "[INSERT PROJECT COST HERE]",
+          "completed": "[INSERT PROJECT COMPLETION DATE HERE]",
+          "category": "Office Interior Photos",
+          "photoFolder": "[UPLOAD PROJECT PHOTO FOLDER HERE]",
+          "driveLink": "[INSERT GOOGLE DRIVE LINK HERE]",
+          "qrCode": "[INSERT QR CODE HERE]"
+        },
+        {
+          "id": "com-2",
+          "name": "[INSERT PROJECT NAME HERE]",
+          "client": "[INSERT CLIENT NAME HERE]",
+          "location": "[INSERT PROJECT LOCATION HERE]",
+          "size": "[INSERT PROJECT SIZE HERE]",
+          "cost": "[INSERT PROJECT COST HERE]",
+          "completed": "[INSERT PROJECT COMPLETION DATE HERE]",
+          "category": "Reception Area Photos",
+          "photoFolder": "[UPLOAD PROJECT PHOTO FOLDER HERE]",
+          "driveLink": "[INSERT GOOGLE DRIVE LINK HERE]",
+          "qrCode": "[INSERT QR CODE HERE]"
+        }
+      ]
+    }
+  ],
+  "beforeAfter": [
+    {
+      "id": "ba-1",
+      "name": "[INSERT PROJECT NAME HERE]",
+      "location": "[INSERT PROJECT LOCATION HERE]",
+      "beforeLabel": "Before",
+      "afterLabel": "After",
+      "beforeImage": "[UPLOAD BEFORE PHOTO HERE]",
+      "afterImage": "[UPLOAD AFTER PHOTO HERE]",
+      "description": "[INSERT TRANSFORMATION DESCRIPTION HERE]"
+    },
+    {
+      "id": "ba-2",
+      "name": "[INSERT PROJECT NAME HERE]",
+      "location": "[INSERT PROJECT LOCATION HERE]",
+      "beforeLabel": "Before",
+      "afterLabel": "After",
+      "beforeImage": "[UPLOAD BEFORE PHOTO HERE]",
+      "afterImage": "[UPLOAD AFTER PHOTO HERE]",
+      "description": "[INSERT TRANSFORMATION DESCRIPTION HERE]"
+    }
+  ],
+  "photoCategories": [
+    "Living Room Photos",
+    "Bedroom Photos",
+    "Kitchen Photos",
+    "Dining Area Photos",
+    "Office Interior Photos",
+    "Reception Area Photos",
+    "Workspace Photos",
+    "Commercial Interior Photos"
+  ]
+}

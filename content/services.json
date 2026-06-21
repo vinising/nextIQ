@@ -1,0 +1,38 @@
+{
+  "categories": [
+    {
+      "id": "residential",
+      "title": "Residential",
+      "services": [
+        "Residential Interiors",
+        "Luxury Home Interiors",
+        "Apartment Interiors",
+        "Villa Interiors",
+        "Modular Kitchens",
+        "Wardrobes",
+        "False Ceilings",
+        "Space Planning",
+        "Custom Furniture",
+        "Renovation Projects"
+      ]
+    },
+    {
+      "id": "commercial",
+      "title": "Commercial",
+      "services": [
+        "Commercial Interiors",
+        "Office Interiors",
+        "Retail Interiors"
+      ]
+    },
+    {
+      "id": "turnkey",
+      "title": "Turnkey & Consultancy",
+      "services": [
+        "Turnkey Interior Solutions",
+        "Interior Design Consultancy",
+        "Project Management"
+      ]
+    }
+  ]
+}

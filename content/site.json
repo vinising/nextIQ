@@ -1,0 +1,44 @@
+{
+  "company": "NextIQ Interiors Pvt. Ltd.",
+  "tagline": "Transforming Spaces into Experiences",
+  "brandLine": "DESIGN | EXECUTE | ELEVATE",
+  "industry": "Interior Design & Turnkey Interior Execution",
+  "aboutImage": "[UPLOAD ABOUT SECTION IMAGE HERE]",
+  "address": {
+    "line1": "Unit 101, Oxford Towers",
+    "line2": "139/88, HAL Old Airport Road, Kodihalli",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "country": "India"
+  },
+  "directors": [
+    {
+      "name": "Priyanka Bhuyan",
+      "role": "Director",
+      "phone": "+918515837790",
+      "phoneDisplay": "+91-8515837790",
+      "photo": "[UPLOAD DIRECTOR HEADSHOT HERE]",
+      "bio": "[INSERT DIRECTOR BIOGRAPHY HERE — Priyanka Bhuyan brings visionary design leadership and client-centric project delivery to every NextIQ engagement.]"
+    },
+    {
+      "name": "Shweta Singh",
+      "role": "Director",
+      "phone": "+918896565640",
+      "phoneDisplay": "+91-8896565640",
+      "photo": "[UPLOAD DIRECTOR HEADSHOT HERE]",
+      "bio": "[INSERT DIRECTOR BIOGRAPHY HERE — Shweta Singh oversees execution excellence, ensuring every project is delivered on time, on budget, and beyond expectations.]"
+    }
+  ],
+  "contact": {
+    "email": "[INSERT EMAIL HERE]",
+    "website": "[INSERT WEBSITE URL HERE]",
+    "googleMaps": "[INSERT GOOGLE MAPS LINK HERE]",
+    "social": {
+      "instagram": "[INSERT INSTAGRAM URL HERE]",
+      "facebook": "[INSERT FACEBOOK URL HERE]",
+      "linkedin": "[INSERT LINKEDIN URL HERE]",
+      "youtube": "[INSERT YOUTUBE URL HERE]"
+    }
+  },
+  "closingStatement": "Let's Design Something Extraordinary Together."
+}
