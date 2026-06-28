@@ -111,6 +111,8 @@ export async function listMediaFolder(folderPath: string): Promise<string[]> {
       const rel = prefix ? `${prefix}/${entry.name}` : entry.name;
       const full = path.join(dir, entry.name);
       if (entry.isDirectory()) {
+        const name = entry.name.toLowerCase();
+        if (name === "qr" || name === "qrcode" || name === "qr-code") continue;
         walk(full, rel);
       } else if (IMAGE_EXT.test(entry.name)) {
         files.push(`${folderPath.replace(/\/$/, "")}/${rel}`);

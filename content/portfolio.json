@@ -27,7 +27,7 @@
           "cost": "[INSERT PROJECT COST HERE]",
           "completed": "[INSERT PROJECT COMPLETION DATE HERE]",
           "category": "Bedroom",
-          "photoFolder": "[UPLOAD PROJECT PHOTO FOLDER HERE]",
+          "photoFolder": "/uploads/portfolio-sections0-projects1-photoFolder/",
           "driveLink": "[INSERT GOOGLE DRIVE LINK HERE]",
           "qrCode": "[INSERT QR CODE HERE]"
         }
