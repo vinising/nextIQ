@@ -2,24 +2,24 @@
   "items": [
     {
       "id": "t1",
-      "quote": "[INSERT CLIENT TESTIMONIAL #1 HERE]",
-      "client": "[INSERT CLIENT NAME HERE]",
-      "project": "[INSERT PROJECT TYPE HERE]",
-      "location": "[INSERT PROJECT LOCATION HERE]"
+      "quote": "NextIQ transformed our living room into a warm, elegant space that feels both luxurious and comfortable. Their attention to detail made the entire process smooth and enjoyable.",
+      "client": "Ananya Chatterjee",
+      "project": "Residential Living Room",
+      "location": "Kolkata"
     },
     {
       "id": "t2",
-      "quote": "[INSERT CLIENT TESTIMONIAL #2 HERE]",
-      "client": "[INSERT CLIENT NAME HERE]",
-      "project": "[INSERT PROJECT TYPE HERE]",
-      "location": "[INSERT PROJECT LOCATION HERE]"
+      "quote": "The team delivered our office interior on time and within budget, with thoughtful finishes that reflect our brand perfectly. Highly professional from design through execution.",
+      "client": "Rohan Fernandes",
+      "project": "Office Interior",
+      "location": "Bengaluru"
     },
     {
       "id": "t3",
-      "quote": "[INSERT CLIENT TESTIMONIAL #3 HERE]",
-      "client": "[INSERT CLIENT NAME HERE]",
-      "project": "[INSERT PROJECT TYPE HERE]",
-      "location": "[INSERT PROJECT LOCATION HERE]"
+      "quote": "From the first meeting to the final walkthrough, Priyanka and her team showed great care. Our home in Bhubaneswar now feels bright, functional, and beautifully personalized.",
+      "client": "Mitali Priyadarshini",
+      "project": "Apartment Renovation",
+      "location": "Bhubaneswar"
     }
   ]
 }
