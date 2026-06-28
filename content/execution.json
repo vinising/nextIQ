@@ -1,0 +1,7 @@
+{
+  "executionImages": {
+    "siteExecution": "/uploads/execution/site-execution/",
+    "materialSelection": "/uploads/execution/material-selection/",
+    "qualityInspection": "/uploads/execution/quality-inspection/"
+  }
+}

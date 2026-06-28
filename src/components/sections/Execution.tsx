@@ -1,7 +1,25 @@
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { MediaPlaceholder } from "@/components/ui/PlaceholderField";
+import { ContentMedia } from "@/components/edit/ContentMedia";
+import { read_file } from "@/lib/content-fs";
 
-export function Execution() {
+async function getExecution() {
+  try {
+    const content = await read_file("execution");
+    return content;
+  } catch {
+    return {
+      executionImages: {
+        siteExecution: "/uploads/execution/site-execution/",
+        materialSelection: "/uploads/execution/material-selection/",
+        qualityInspection: "/uploads/execution/quality-inspection/",
+      },
+    };
+  }
+}
+
+export async function Execution() {
+  const execution = await getExecution();
+  
   const highlights = [
     "Dedicated site supervisors on every project",
     "Daily progress tracking and client updates",
@@ -39,10 +57,22 @@ export function Execution() {
           </div>
 
           <div className="grid gap-4 sm:grid-cols-2">
-            <MediaPlaceholder label="[Site execution — team at work]" aspect="square" />
-            <MediaPlaceholder label="[Material selection scene]" aspect="square" />
-            <MediaPlaceholder
+            <ContentMedia
+              value={execution.executionImages.siteExecution}
+              label="[Site execution — team at work]"
+              path="executionImages.siteExecution"
+              aspect="square"
+            />
+            <ContentMedia
+              value={execution.executionImages.materialSelection}
+              label="[Material selection scene]"
+              path="executionImages.materialSelection"
+              aspect="square"
+            />
+            <ContentMedia
+              value={execution.executionImages.qualityInspection}
               label="[Quality inspection on site]"
+              path="executionImages.qualityInspection"
               aspect="square"
               className="sm:col-span-2"
             />
