@@ -1,8 +1,8 @@
 {
   "stats": [
-    { "label": "Projects Completed", "value": "[PROJECTS COMPLETED]", "suffix": "+" },
-    { "label": "Happy Clients", "value": "[HAPPY CLIENTS]", "suffix": "+" },
-    { "label": "Years of Excellence", "value": "[YEARS EXPERIENCE]", "suffix": "+" },
-    { "label": "Sq. Ft. Delivered", "value": "[SQ FT DELIVERED]", "suffix": "+" }
+    { "label": "Projects Completed", "value": "29", "suffix": "+" },
+    { "label": "Happy Clients", "value": "22", "suffix": "+" },
+    { "label": "Years of Excellence", "value": "5", "suffix": "+" },
+    { "label": "Sq. Ft. Delivered", "value": "120000", "suffix": "+" }
   ]
 }

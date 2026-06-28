@@ -116,7 +116,7 @@ export async function getDeckSlides(): Promise<DeckSlide[]> {
     number: 14,
     title: "Project Impact",
     bullets: [
-      "45+ Projects completed",
+      "29+ Projects completed",
       "40+ Happy clients",
       "5+ Years of experience",
       "120,000+ Sq. Ft. delivered",

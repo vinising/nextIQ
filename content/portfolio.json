@@ -143,13 +143,13 @@
   "beforeAfter": [
     {
       "id": "ba-1",
-      "name": "[INSERT PROJECT NAME HERE]",
-      "location": "[INSERT PROJECT LOCATION HERE]",
+      "name": "Alipore Heritage Residence",
+      "location": "Alipore, Kolkata",
       "beforeLabel": "Before",
       "afterLabel": "After",
       "beforeImage": "/uploads/before-after-ba-1/before/",
       "afterImage": "/uploads/before-after-ba-1/after/",
-      "description": "[INSERT TRANSFORMATION DESCRIPTION HERE]"
+      "description": "A classic Kolkata home for client Riya Mukherjee transformed into a bright, modern living space while preserving traditional charm. The redesign improved flow, added elegant storage, and brought warm, contemporary finishes to the residence."
     },
     {
       "id": "ba-2",
