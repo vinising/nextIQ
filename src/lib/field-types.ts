@@ -8,12 +8,10 @@ export type FieldKind =
   | "folder"
   | "qr";
 
-const GALLERY_KEYS = new Set(["photoFolder"]);
+const GALLERY_KEYS = new Set(["photoFolder", "beforeImage", "afterImage"]);
 const FOLDER_KEYS = new Set(["videoFolder"]);
 const IMAGE_KEYS = new Set([
   "thumbnail",
-  "beforeImage",
-  "afterImage",
   "aboutImage",
   "photo",
   "qrCode",

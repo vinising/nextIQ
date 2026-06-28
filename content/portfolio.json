@@ -147,8 +147,8 @@
       "location": "[INSERT PROJECT LOCATION HERE]",
       "beforeLabel": "Before",
       "afterLabel": "After",
-      "beforeImage": "[UPLOAD BEFORE PHOTO HERE]",
-      "afterImage": "[UPLOAD AFTER PHOTO HERE]",
+      "beforeImage": "/uploads/before-after-ba-1/before/",
+      "afterImage": "/uploads/before-after-ba-1/after/",
       "description": "[INSERT TRANSFORMATION DESCRIPTION HERE]"
     },
     {
@@ -157,8 +157,8 @@
       "location": "[INSERT PROJECT LOCATION HERE]",
       "beforeLabel": "Before",
       "afterLabel": "After",
-      "beforeImage": "[UPLOAD BEFORE PHOTO HERE]",
-      "afterImage": "[UPLOAD AFTER PHOTO HERE]",
+      "beforeImage": "/uploads/before-after-ba-2/before/",
+      "afterImage": "/uploads/before-after-ba-2/after/",
       "description": "[INSERT TRANSFORMATION DESCRIPTION HERE]"
     }
   ],
