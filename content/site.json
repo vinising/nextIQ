@@ -17,16 +17,16 @@
       "role": "Director",
       "phone": "+918515837790",
       "phoneDisplay": "+91-8515837790",
-      "photo": "[UPLOAD DIRECTOR HEADSHOT HERE]",
-      "bio": "[INSERT DIRECTOR BIOGRAPHY HERE — Priyanka Bhuyan brings visionary design leadership and client-centric project delivery to every NextIQ engagement.]"
+      "photo": "/uploads/directors/priyanka-bhuyan.png",
+      "bio": "Priyanka Bhuyan is a passionate interior designer and design leader at NextIQ Interiors, with a strong foundation from KIIT Polytechnic and experience across multiple design studios. Her work reflects a thoughtful blend of aesthetics, functionality, and client-focused creativity, bringing warmth and elegance to every space she shapes."
     },
     {
       "name": "Shweta Singh",
       "role": "Director",
       "phone": "+918896565640",
       "phoneDisplay": "+91-8896565640",
-      "photo": "[UPLOAD DIRECTOR HEADSHOT HERE]",
-      "bio": "[INSERT DIRECTOR BIOGRAPHY HERE — Shweta Singh oversees execution excellence, ensuring every project is delivered on time, on budget, and beyond expectations.]"
+      "photo": "/uploads/directors/shweta-singh.png",
+      "bio": "Shweta Singh brings a calm, detail-driven approach to interior design and project execution at NextIQ Interiors. With a sharp eye for design harmony and a commitment to seamless delivery, she ensures each project balances beauty, practicality, and lasting value."
     }
   ],
   "contact": {

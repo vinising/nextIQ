@@ -21,21 +21,23 @@ export async function Team() {
               key={director.name}
               className="overflow-hidden rounded-2xl border border-beige-dark bg-gradient-to-br from-white to-beige/40 shadow-sm"
             >
-              <ContentMedia
-                value={director.photo ?? `[PROFESSIONAL HEADSHOT — ${director.name}]`}
-                label={`[PROFESSIONAL HEADSHOT — ${director.name}]`}
-                path={`site.directors[${index}].photo`}
-                aspect="wide"
-                className="rounded-none border-0 border-b border-beige-dark"
-              />
-              <div className="p-8">
+              <div className="mx-auto mt-8 flex h-40 w-40 items-center justify-center overflow-hidden rounded-full border-2 border-beige-dark bg-beige/10">
+                <ContentMedia
+                  value={director.photo ?? `[PROFESSIONAL HEADSHOT — ${director.name}]`}
+                  label={`[PROFESSIONAL HEADSHOT — ${director.name}]`}
+                  path={`site.directors[${index}].photo`}
+                  aspect="square"
+                  className="h-full w-full rounded-full"
+                />
+              </div>
+              <div className="px-8 pb-8 pt-6 text-center">
                 <h3 className="font-serif text-2xl font-semibold">{director.name}</h3>
                 <p className="text-sm font-medium text-gold">{director.role}</p>
                 <ContentField
                   label="Phone display"
                   value={director.phoneDisplay}
                   path={`site.directors[${index}].phoneDisplay`}
-                  className="mt-2"
+                  className="mt-4"
                 />
                 <ContentField
                   label="Bio"

@@ -41,7 +41,7 @@ interface ContentMediaProps {
   value: string;
   label: string;
   path?: string;
-  aspect?: "video" | "square" | "wide";
+  aspect?: "video" | "square" | "wide" | "portrait";
   className?: string;
 }
 

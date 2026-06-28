@@ -14,7 +14,7 @@ import { MediaGallery } from "./MediaGallery";
 interface ResolvedMediaProps {
   value: string;
   label: string;
-  aspect?: "video" | "square" | "wide";
+  aspect?: "video" | "square" | "wide" | "portrait";
   className?: string;
   activeIndex?: number;
   onIndexChange?: (index: number) => void;
@@ -54,7 +54,9 @@ export function ResolvedMedia({
       ? "aspect-video"
       : aspect === "square"
         ? "aspect-square"
-        : "aspect-[16/10]";
+        : aspect === "portrait"
+          ? "aspect-[4/5]"
+          : "aspect-[16/10]";
 
   if (!url || isPlaceholder(value)) {
     return (
