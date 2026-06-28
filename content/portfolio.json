@@ -20,15 +20,15 @@
         },
         {
           "id": "res-2",
-          "name": "[INSERT PROJECT NAME HERE]",
-          "client": "[INSERT CLIENT NAME HERE]",
-          "location": "[INSERT PROJECT LOCATION HERE]",
-          "size": "[INSERT PROJECT SIZE HERE]",
+          "name": "Nikoo Home 2",
+          "client": "Ku_sha_ie N_g_p_l",
+          "location": "Nikoo Home 2, Thanisandra, Bengaluru",
+          "size": "3500 sq ft",
           "cost": "[INSERT PROJECT COST HERE]",
-          "completed": "[INSERT PROJECT COMPLETION DATE HERE]",
+          "completed": "June 2025",
           "category": "Bedroom",
           "photoFolder": "/uploads/portfolio-sections0-projects1-photoFolder/",
-          "driveLink": "[INSERT GOOGLE DRIVE LINK HERE]",
+          "driveLink": "https://drive.google.com/drive/folders/1N_Tn1Z1Snr0TSHLaYy6GP1CM3vn28drN?usp=sharing",
           "qrCode": "[INSERT QR CODE HERE]"
         }
       ]
