@@ -7,15 +7,15 @@
       "projects": [
         {
           "id": "res-1",
-          "name": "[INSERT PROJECT NAME HERE]",
-          "client": "[INSERT CLIENT NAME HERE]",
-          "location": "[INSERT PROJECT LOCATION HERE]",
-          "size": "[INSERT PROJECT SIZE HERE]",
-          "cost": "[INSERT PROJECT COST HERE]",
-          "completed": "[INSERT PROJECT COMPLETION DATE HERE]",
+          "name": "CBR Sarasthira",
+          "client": "I_mr_n C_e_a",
+          "location": "Bidarahalli Hobli, Banglore East, Bengaluru",
+          "size": "2670 sqft",
+          "cost": "9.6 Lakh",
+          "completed": "February 2026",
           "category": "Living Room",
           "photoFolder": "/uploads/portfolio-sections0-projects0-photoFolder/",
-          "driveLink": "[INSERT GOOGLE DRIVE LINK HERE]",
+          "driveLink": "https://drive.google.com/drive/folders/1K9gTn5dDsfBKhFLg5-sYBkA49wmlOMb2?usp=sharing",
           "qrCode": "[INSERT QR CODE HERE]"
         },
         {
