@@ -1,10 +1,10 @@
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { ContentMedia } from "@/components/edit/ContentMedia";
-import { read_file } from "@/lib/content-fs";
+import { readContentFile } from "@/lib/content-fs";
 
 async function getExecution() {
   try {
-    const content = await read_file("execution");
+    const content = await readContentFile("execution");
     return content;
   } catch {
     return {
