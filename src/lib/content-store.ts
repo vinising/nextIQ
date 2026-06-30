@@ -20,6 +20,7 @@ import { CONTENT_FILES, type ContentFileName } from "./content-files";
 export type { UploadFileInput, UploadResult };
 
 const IMAGE_EXT = /\.(jpe?g|png|gif|webp|avif|svg)$/i;
+const VIDEO_EXT = /\.(mp4|webm|mov|m4v)$/i;
 const UPLOADS_DIR = path.join(process.cwd(), "public", "uploads");
 const PUBLIC_DIR = path.join(process.cwd(), "public");
 
@@ -114,7 +115,7 @@ export async function listMediaFolder(folderPath: string): Promise<string[]> {
         const name = entry.name.toLowerCase();
         if (name === "qr" || name === "qrcode" || name === "qr-code") continue;
         walk(full, rel);
-      } else if (IMAGE_EXT.test(entry.name)) {
+      } else if (IMAGE_EXT.test(entry.name) || VIDEO_EXT.test(entry.name)) {
         files.push(`${folderPath.replace(/\/$/, "")}/${rel}`);
       }
     }

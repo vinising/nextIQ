@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useReducedMotion } from "framer-motion";
+import { isVideoPath } from "@/lib/media";
 
 type Aspect = "video" | "square" | "wide";
 
@@ -115,14 +116,22 @@ export function MediaGallery({
       >
         {images.map((src) => (
           <div key={src} className="relative h-full w-full shrink-0">
-            <Image
-              src={src}
-              alt={alt}
-              fill
-              className="object-cover"
-              sizes="(max-width:768px) 100vw, 50vw"
-              draggable={false}
-            />
+            {isVideoPath(src) ? (
+              <video
+                src={src}
+                controls
+                className="h-full w-full object-cover"
+              />
+            ) : (
+              <Image
+                src={src}
+                alt={alt}
+                fill
+                className="object-cover"
+                sizes="(max-width:768px) 100vw, 50vw"
+                draggable={false}
+              />
+            )}
           </div>
         ))}
       </div>

@@ -1,11 +1,25 @@
 interface PlaceholderFieldProps {
   label: string;
   value: string;
+  href?: string;
   className?: string;
 }
 
-export function PlaceholderField({ label, value, className = "" }: PlaceholderFieldProps) {
+export function PlaceholderField({ label, value, href, className = "" }: PlaceholderFieldProps) {
   const isPlaceholder = value.startsWith("[");
+  const content = !isPlaceholder && href ? (
+    <a
+      href={href}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="text-foreground hover:text-gold hover:underline"
+    >
+      {value}
+    </a>
+  ) : (
+    value
+  );
+
   return (
     <div className={className}>
       <p className="text-[10px] font-semibold tracking-wider text-grey uppercase">
@@ -16,7 +30,7 @@ export function PlaceholderField({ label, value, className = "" }: PlaceholderFi
           isPlaceholder ? "italic text-gold/80" : "text-foreground"
         }`}
       >
-        {value}
+        {content}
       </p>
     </div>
   );

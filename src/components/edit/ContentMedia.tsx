@@ -145,13 +145,22 @@ export function ContentMedia({ value, label, path, aspect = "wide", className = 
           <>
             {kind === "gallery" && (
               <>
-                <button
-                  type="button"
-                  onClick={() => fileRef.current?.click()}
-                  className="rounded-full bg-white px-4 py-1.5 text-xs font-semibold text-foreground shadow hover:bg-beige"
-                >
-                  Add photos…
-                </button>
+                <div className="flex flex-wrap items-center justify-center gap-2">
+                  <button
+                    type="button"
+                    onClick={() => fileRef.current?.click()}
+                    className="rounded-full bg-white px-4 py-1.5 text-xs font-semibold text-foreground shadow hover:bg-beige"
+                  >
+                    Add photos…
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => folderRef.current?.click()}
+                    className="rounded-full bg-white px-4 py-1.5 text-xs font-semibold text-foreground shadow hover:bg-beige"
+                  >
+                    Choose folder…
+                  </button>
+                </div>
                 {galleryImages.length > 0 && (
                   <div className="flex max-w-[90%] gap-1 overflow-x-auto rounded-lg bg-black/30 p-1">
                     {galleryImages.map((src, i) => (

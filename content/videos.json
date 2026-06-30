@@ -3,72 +3,52 @@
     {
       "id": "vw-1",
       "title": "Video Walkthrough #1",
-      "description": "[INSERT SHORT DESCRIPTION HERE — e.g., Luxury villa living and dining tour]",
+      "description": "A detailed walkthrough of our signature contemporary residence, highlighting warm textures, layered lighting, and seamless living areas.",
       "thumbnail": "[THUMBNAIL PLACEHOLDER]",
-      "driveLink": "[INSERT GOOGLE DRIVE LINK HERE]",
-      "youtubeLink": "[INSERT YOUTUBE LINK HERE]",
-      "qrCode": "[INSERT QR CODE HERE]",
-      "videoFolder": "[UPLOAD PROJECT VIDEO FOLDER HERE]"
+      "driveLink": "https://drive.google.com/drive/folders/1eUu96WC3lV7UKePSF-DCPOq5mhiE5Ihz?usp=drive_link",
+      "youtubeLink": "https://youtube.com/@nextiq_interiors?si=-ocJ7nI-Hf7_1YHl",
+      "qrCode": "https://drive.google.com/drive/folders/1eUu96WC3lV7UKePSF-DCPOq5mhiE5Ihz?usp=drive_link",
+      "videoFolder": "/uploads/videos-vw-1-videoFolder/"
     },
     {
       "id": "vw-2",
       "title": "Video Walkthrough #2",
-      "description": "[INSERT SHORT DESCRIPTION HERE]",
+      "description": "A cinema-style tour of our modern living room and dining sequence, focusing on spatial flow and elegant detailing.",
       "thumbnail": "[THUMBNAIL PLACEHOLDER]",
-      "driveLink": "[INSERT GOOGLE DRIVE LINK HERE]",
-      "youtubeLink": "[INSERT YOUTUBE LINK HERE]",
-      "qrCode": "[INSERT QR CODE HERE]",
-      "videoFolder": "[UPLOAD PROJECT VIDEO FOLDER HERE]"
+      "driveLink": "https://drive.google.com/drive/folders/1eUu96WC3lV7UKePSF-DCPOq5mhiE5Ihz?usp=drive_link",
+      "youtubeLink": "https://youtube.com/@nextiq_interiors?si=-ocJ7nI-Hf7_1YHl",
+      "qrCode": "https://drive.google.com/drive/folders/1eUu96WC3lV7UKePSF-DCPOq5mhiE5Ihz?usp=drive_link",
+      "videoFolder": "/uploads/videos-vw-2-videoFolder/"
     },
     {
       "id": "vw-3",
       "title": "Video Walkthrough #3",
-      "description": "[INSERT SHORT DESCRIPTION HERE]",
+      "description": "A paced video showcase of our premium bedroom and lounge interiors, accentuating bespoke finishes and ambient lighting.",
       "thumbnail": "[THUMBNAIL PLACEHOLDER]",
-      "driveLink": "[INSERT GOOGLE DRIVE LINK HERE]",
-      "youtubeLink": "[INSERT YOUTUBE LINK HERE]",
-      "qrCode": "[INSERT QR CODE HERE]",
-      "videoFolder": "[UPLOAD PROJECT VIDEO FOLDER HERE]"
+      "driveLink": "https://drive.google.com/drive/folders/1eUu96WC3lV7UKePSF-DCPOq5mhiE5Ihz?usp=drive_link",
+      "youtubeLink": "https://youtube.com/@nextiq_interiors?si=-ocJ7nI-Hf7_1YHl",
+      "qrCode": "https://drive.google.com/drive/folders/1eUu96WC3lV7UKePSF-DCPOq5mhiE5Ihz?usp=drive_link",
+      "videoFolder": "/uploads/videos-vw-3-videoFolder/"
     },
     {
       "id": "ct-1",
       "title": "Client Testimonial Video #1",
-      "description": "[INSERT SHORT DESCRIPTION HERE]",
+      "description": "A heartfelt client testimonial film sharing the project experience, quality, and finished design outcomes.",
       "thumbnail": "[THUMBNAIL PLACEHOLDER]",
-      "driveLink": "[INSERT GOOGLE DRIVE LINK HERE]",
-      "youtubeLink": "[INSERT YOUTUBE LINK HERE]",
-      "qrCode": "[INSERT QR CODE HERE]",
-      "videoFolder": "[UPLOAD PROJECT VIDEO FOLDER HERE]"
+      "driveLink": "https://drive.google.com/drive/folders/1eUu96WC3lV7UKePSF-DCPOq5mhiE5Ihz?usp=drive_link",
+      "youtubeLink": "https://youtube.com/@nextiq_interiors?si=-ocJ7nI-Hf7_1YHl",
+      "qrCode": "https://drive.google.com/drive/folders/1eUu96WC3lV7UKePSF-DCPOq5mhiE5Ihz?usp=drive_link",
+      "videoFolder": "/uploads/videos-ct-1-videoFolder/"
     },
     {
       "id": "ct-2",
       "title": "Client Testimonial Video #2",
-      "description": "[INSERT SHORT DESCRIPTION HERE]",
+      "description": "A second testimonial story capturing the client’s perspective on the design process and final space transformation.",
       "thumbnail": "[THUMBNAIL PLACEHOLDER]",
-      "driveLink": "[INSERT GOOGLE DRIVE LINK HERE]",
-      "youtubeLink": "[INSERT YOUTUBE LINK HERE]",
-      "qrCode": "[INSERT QR CODE HERE]",
-      "videoFolder": "[UPLOAD PROJECT VIDEO FOLDER HERE]"
-    },
-    {
-      "id": "sp-1",
-      "title": "Site Progress Video",
-      "description": "[INSERT SHORT DESCRIPTION HERE — e.g., Turnkey execution timelapse]",
-      "thumbnail": "[THUMBNAIL PLACEHOLDER]",
-      "driveLink": "[INSERT GOOGLE DRIVE LINK HERE]",
-      "youtubeLink": "[INSERT YOUTUBE LINK HERE]",
-      "qrCode": "[INSERT QR CODE HERE]",
-      "videoFolder": "[UPLOAD PROJECT VIDEO FOLDER HERE]"
-    },
-    {
-      "id": "ba-v",
-      "title": "Before & After Transformation Video",
-      "description": "[INSERT SHORT DESCRIPTION HERE]",
-      "thumbnail": "[THUMBNAIL PLACEHOLDER]",
-      "driveLink": "[INSERT GOOGLE DRIVE LINK HERE]",
-      "youtubeLink": "[INSERT YOUTUBE LINK HERE]",
-      "qrCode": "[INSERT QR CODE HERE]",
-      "videoFolder": "[UPLOAD PROJECT VIDEO FOLDER HERE]"
+      "driveLink": "https://drive.google.com/drive/folders/1eUu96WC3lV7UKePSF-DCPOq5mhiE5Ihz?usp=drive_link",
+      "youtubeLink": "https://youtube.com/@nextiq_interiors?si=-ocJ7nI-Hf7_1YHl",
+      "qrCode": "https://drive.google.com/drive/folders/1eUu96WC3lV7UKePSF-DCPOq5mhiE5Ihz?usp=drive_link",
+      "videoFolder": "/uploads/videos-ct-2-videoFolder/"
     }
   ]
 }

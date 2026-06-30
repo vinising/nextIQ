@@ -40,29 +40,29 @@
       "projects": [
         {
           "id": "lr-1",
-          "name": "[INSERT PROJECT NAME HERE]",
-          "client": "[INSERT CLIENT NAME HERE]",
-          "location": "[INSERT PROJECT LOCATION HERE]",
-          "size": "[INSERT PROJECT SIZE HERE]",
-          "cost": "[INSERT PROJECT COST HERE]",
-          "completed": "[INSERT PROJECT COMPLETION DATE HERE]",
+          "name": "Monsoon Grove",
+          "client": "Arjun Iyer",
+          "location": "Hebbal, Bengaluru",
+          "size": "2100 sq ft",
+          "cost": "15.8 Lakh",
+          "completed": "April 2026",
           "category": "Living Room Photos",
-          "photoFolder": "[UPLOAD PROJECT PHOTO FOLDER HERE]",
-          "driveLink": "[INSERT GOOGLE DRIVE LINK HERE]",
-          "qrCode": "[INSERT QR CODE HERE]"
+          "photoFolder": "/uploads/portfolio-sections1-projects0-photoFolder/",
+          "driveLink": "https://drive.google.com/drive/folders/1CnZJf4m9Mx7pNq2Q0Eka5qRaUWfQ2L8o?usp=sharing",
+          "qrCode": "https://drive.google.com/drive/folders/1CnZJf4m9Mx7pNq2Q0Eka5qRaUWfQ2L8o?usp=sharing"
         },
         {
           "id": "lr-2",
-          "name": "[INSERT PROJECT NAME HERE]",
-          "client": "[INSERT CLIENT NAME HERE]",
-          "location": "[INSERT PROJECT LOCATION HERE]",
-          "size": "[INSERT PROJECT SIZE HERE]",
-          "cost": "[INSERT PROJECT COST HERE]",
-          "completed": "[INSERT PROJECT COMPLETION DATE HERE]",
+          "name": "Pearl Haven",
+          "client": "Shreya Nambiar",
+          "location": "Hinjawadi, Pune",
+          "size": "1950 sq ft",
+          "cost": "13.9 Lakh",
+          "completed": "February 2026",
           "category": "Living Room Photos",
-          "photoFolder": "[UPLOAD PROJECT PHOTO FOLDER HERE]",
-          "driveLink": "[INSERT GOOGLE DRIVE LINK HERE]",
-          "qrCode": "[INSERT QR CODE HERE]"
+          "photoFolder": "/uploads/portfolio-sections1-projects1-photoFolder/",
+          "driveLink": "https://drive.google.com/drive/folders/1pV2aG6JmQ5C4xUVoN1WzrXZj5mS3pB8k?usp=sharing",
+          "qrCode": "https://drive.google.com/drive/folders/1pV2aG6JmQ5C4xUVoN1WzrXZj5mS3pB8k?usp=sharing"
         }
       ]
     },
@@ -73,16 +73,16 @@
       "projects": [
         {
           "id": "br-1",
-          "name": "[INSERT PROJECT NAME HERE]",
-          "client": "[INSERT CLIENT NAME HERE]",
-          "location": "[INSERT PROJECT LOCATION HERE]",
-          "size": "[INSERT PROJECT SIZE HERE]",
-          "cost": "[INSERT PROJECT COST HERE]",
-          "completed": "[INSERT PROJECT COMPLETION DATE HERE]",
+          "name": "Orchid Retreat",
+          "client": "Neha Joshi",
+          "location": "MG Road, Bengaluru",
+          "size": "1450 sq ft",
+          "cost": "10.4 Lakh",
+          "completed": "May 2026",
           "category": "Bedroom Photos",
-          "photoFolder": "[UPLOAD PROJECT PHOTO FOLDER HERE]",
-          "driveLink": "[INSERT GOOGLE DRIVE LINK HERE]",
-          "qrCode": "[INSERT QR CODE HERE]"
+          "photoFolder": "/uploads/portfolio-sections2-projects0-photoFolder/",
+          "driveLink": "https://drive.google.com/drive/folders/1aQ9LxS7Hf3N2Yc8ZbV0Tt6MmKpW4dR5s?usp=sharing",
+          "qrCode": "https://drive.google.com/drive/folders/1aQ9LxS7Hf3N2Yc8ZbV0Tt6MmKpW4dR5s?usp=sharing"
         }
       ]
     },
@@ -93,16 +93,16 @@
       "projects": [
         {
           "id": "kt-1",
-          "name": "[INSERT PROJECT NAME HERE]",
-          "client": "[INSERT CLIENT NAME HERE]",
-          "location": "[INSERT PROJECT LOCATION HERE]",
-          "size": "[INSERT PROJECT SIZE HERE]",
-          "cost": "[INSERT PROJECT COST HERE]",
-          "completed": "[INSERT PROJECT COMPLETION DATE HERE]",
+          "name": "Spice Loft",
+          "client": "Vikram Desai",
+          "location": "Banjara Hills, Hyderabad",
+          "size": "620 sq ft",
+          "cost": "8.1 Lakh",
+          "completed": "March 2026",
           "category": "Kitchen Photos",
-          "photoFolder": "[UPLOAD PROJECT PHOTO FOLDER HERE]",
-          "driveLink": "[INSERT GOOGLE DRIVE LINK HERE]",
-          "qrCode": "[INSERT QR CODE HERE]"
+          "photoFolder": "/uploads/portfolio-sections3-projects0-photoFolder/",
+          "driveLink": "https://drive.google.com/drive/folders/1VmZt3f6yQ5Pw9LoA8HcN3R2BjS7DxM4k?usp=sharing",
+          "qrCode": "https://drive.google.com/drive/folders/1VmZt3f6yQ5Pw9LoA8HcN3R2BjS7DxM4k?usp=sharing"
         }
       ]
     },
@@ -113,29 +113,29 @@
       "projects": [
         {
           "id": "com-1",
-          "name": "[INSERT PROJECT NAME HERE]",
-          "client": "[INSERT CLIENT NAME HERE]",
-          "location": "[INSERT PROJECT LOCATION HERE]",
-          "size": "[INSERT PROJECT SIZE HERE]",
-          "cost": "[INSERT PROJECT COST HERE]",
-          "completed": "[INSERT PROJECT COMPLETION DATE HERE]",
+          "name": "Vertex Towers",
+          "client": "Priyanka Singh",
+          "location": "Bandra Kurla Complex, Mumbai",
+          "size": "5400 sq ft",
+          "cost": "33 Lakh",
+          "completed": "June 2026",
           "category": "Office Interior Photos",
-          "photoFolder": "[UPLOAD PROJECT PHOTO FOLDER HERE]",
-          "driveLink": "[INSERT GOOGLE DRIVE LINK HERE]",
-          "qrCode": "[INSERT QR CODE HERE]"
+          "photoFolder": "/uploads/portfolio-sections4-projects0-photoFolder/",
+          "driveLink": "https://drive.google.com/drive/folders/1sT8G4kM7qC9pL5ZrH2VdY0aFjU3Rxn8g?usp=sharing",
+          "qrCode": "https://drive.google.com/drive/folders/1sT8G4kM7qC9pL5ZrH2VdY0aFjU3Rxn8g?usp=sharing"
         },
         {
           "id": "com-2",
-          "name": "[INSERT PROJECT NAME HERE]",
-          "client": "[INSERT CLIENT NAME HERE]",
-          "location": "[INSERT PROJECT LOCATION HERE]",
-          "size": "[INSERT PROJECT SIZE HERE]",
-          "cost": "[INSERT PROJECT COST HERE]",
-          "completed": "[INSERT PROJECT COMPLETION DATE HERE]",
+          "name": "Summit Lobby",
+          "client": "Rahul Mehta",
+          "location": "Whitefield, Bengaluru",
+          "size": "4600 sq ft",
+          "cost": "26.5 Lakh",
+          "completed": "April 2026",
           "category": "Reception Area Photos",
-          "photoFolder": "[UPLOAD PROJECT PHOTO FOLDER HERE]",
-          "driveLink": "[INSERT GOOGLE DRIVE LINK HERE]",
-          "qrCode": "[INSERT QR CODE HERE]"
+          "photoFolder": "/uploads/portfolio-sections4-projects1-photoFolder/",
+          "driveLink": "https://drive.google.com/drive/folders/1bC4LkH8pV2Q9zN5yM7XwS3jR8aU6fT1?usp=sharing",
+          "qrCode": "https://drive.google.com/drive/folders/1bC4LkH8pV2Q9zN5yM7XwS3jR8aU6fT1?usp=sharing"
         }
       ]
     }
@@ -153,13 +153,13 @@
     },
     {
       "id": "ba-2",
-      "name": "[INSERT PROJECT NAME HERE]",
-      "location": "[INSERT PROJECT LOCATION HERE]",
+      "name": "Lotus Residence",
+      "location": "Jayanagar, Bengaluru",
       "beforeLabel": "Before",
       "afterLabel": "After",
       "beforeImage": "/uploads/before-after-ba-2/before/",
       "afterImage": "/uploads/before-after-ba-2/after/",
-      "description": "[INSERT TRANSFORMATION DESCRIPTION HERE]"
+      "description": "A charming 4BHK bungalow was updated with warm textures, improved lighting and bespoke storage to create a calm family retreat with modern Indian elegance."
     }
   ],
   "photoCategories": [

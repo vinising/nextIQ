@@ -83,14 +83,24 @@ export function MediaField({ kind, label, value, targetDir, onChange }: MediaFie
         )}
 
         {kind === "gallery" && (
-          <button
-            type="button"
-            onClick={() => fileRef.current?.click()}
-            disabled={uploading}
-            className="rounded-lg border border-gold/40 bg-white px-3 py-1.5 text-xs font-medium text-gold hover:bg-beige disabled:opacity-50"
-          >
-            {uploading ? "Uploading…" : "Add photos…"}
-          </button>
+          <>
+            <button
+              type="button"
+              onClick={() => fileRef.current?.click()}
+              disabled={uploading}
+              className="rounded-lg border border-gold/40 bg-white px-3 py-1.5 text-xs font-medium text-gold hover:bg-beige disabled:opacity-50"
+            >
+              {uploading ? "Uploading…" : "Add photos…"}
+            </button>
+            <button
+              type="button"
+              onClick={() => folderRef.current?.click()}
+              disabled={uploading}
+              className="rounded-lg border border-gold/40 bg-white px-3 py-1.5 text-xs font-medium text-gold hover:bg-beige disabled:opacity-50"
+            >
+              {uploading ? "Uploading…" : "Choose folder…"}
+            </button>
+          </>
         )}
 
         {kind === "folder" && (

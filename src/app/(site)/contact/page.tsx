@@ -1,7 +1,38 @@
 import Link from "next/link";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { PlaceholderField } from "@/components/ui/PlaceholderField";
+import { QRPlaceholder } from "@/components/ui/QRPlaceholder";
 import { getSite } from "@/lib/content-server";
+
+type ContactLinkProps = {
+  label: string;
+  value: string;
+  href: string;
+  icon: JSX.Element;
+};
+
+function ContactLink({ label, value, href, icon }: ContactLinkProps) {
+  return (
+    <a
+      href={href}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="group flex items-center justify-between rounded-3xl border border-beige-dark bg-beige/60 px-5 py-4 transition hover:border-gold hover:bg-gold/10"
+    >
+      <div>
+        <p className="text-[10px] font-semibold tracking-wider text-grey uppercase">
+          {label}
+        </p>
+        <p className="mt-2 text-sm text-foreground group-hover:text-gold">
+          {value}
+        </p>
+      </div>
+      <div className="flex h-10 w-10 items-center justify-center rounded-full border border-beige-dark bg-white text-gold transition group-hover:border-gold/70">
+        {icon}
+      </div>
+    </a>
+  );
+}
 
 export default async function ContactPage() {
   const site = await getSite();
@@ -93,15 +124,81 @@ export default async function ContactPage() {
 
             <div className="rounded-2xl border border-beige-dark bg-white p-8 shadow-sm">
               <h3 className="font-serif text-xl font-semibold">Connect</h3>
-              <div className="mt-4 space-y-3">
-                <PlaceholderField label="Email" value={contact.email} />
-                <PlaceholderField label="Website" value={contact.website} />
-                <PlaceholderField label="Instagram" value={contact.social.instagram} />
-                <PlaceholderField label="Facebook" value={contact.social.facebook} />
-                <PlaceholderField label="LinkedIn" value={contact.social.linkedin} />
-                <PlaceholderField label="YouTube" value={contact.social.youtube} />
+              <div className="mt-4 space-y-4">
+                <ContactLink
+                  label="Email"
+                  value={contact.email}
+                  href={`mailto:${contact.email}`}
+                  icon={
+                    <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+                      <path d="M4 5h16v14H4z" />
+                      <path d="M22 7l-10 6L2 7" />
+                    </svg>
+                  }
+                />
+                <ContactLink
+                  label="Website"
+                  value="Website"
+                  href={contact.website}
+                  icon={
+                    <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+                      <path d="M4 12h16" />
+                      <path d="M12 4v16" />
+                      <path d="M6 6l12 12" />
+                    </svg>
+                  }
+                />
+                <ContactLink
+                  label="Instagram"
+                  value="Instagram"
+                  href={contact.social.instagram}
+                  icon={
+                    <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+                      <rect x="4" y="4" width="16" height="16" rx="5" />
+                      <path d="M16 11.37a4 4 0 1 1-4.63-4.63" />
+                      <path d="M17.5 6.5h.01" />
+                    </svg>
+                  }
+                />
+                <ContactLink
+                  label="Facebook"
+                  value="Facebook"
+                  href={contact.social.facebook}
+                  icon={
+                    <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+                      <path d="M18 2h-3a4 4 0 0 0-4 4v3H8v4h3v8h4v-8h3l1-4h-4V6a1 1 0 0 1 1-1h3z" />
+                    </svg>
+                  }
+                />
+                <ContactLink
+                  label="LinkedIn"
+                  value="LinkedIn"
+                  href={contact.social.linkedin}
+                  icon={
+                    <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+                      <path d="M4 4h4v16H4z" />
+                      <circle cx="6" cy="6" r="2" />
+                      <path d="M9 8h4v2h.1a4 4 0 0 1 4-2c4 0 5 2.5 5 6v6h-4v-5.5c0-1.3 0-3-1.8-3-1.8 0-2.1 1.5-2.1 2.9V20H9V8z" />
+                    </svg>
+                  }
+                />
+                <ContactLink
+                  label="YouTube"
+                  value="YouTube"
+                  href={contact.social.youtube}
+                  icon={
+                    <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+                      <path d="M22 7.2a2.8 2.8 0 0 0-1.95-1.95C18.6 5 12 5 12 5s-6.6 0-8.05.25A2.8 2.8 0 0 0 2 7.2 29.3 29.3 0 0 0 2 16.8a2.8 2.8 0 0 0 1.95 1.95C5.4 19 12 19 12 19s6.6 0 8.05-.25A2.8 2.8 0 0 0 22 16.8 29.3 29.3 0 0 0 22 7.2Z" />
+                      <polygon points="10 15 15 12 10 9 10 15" />
+                    </svg>
+                  }
+                />
                 <div className="flex items-center gap-4 pt-2">
-                  <PlaceholderField label="QR Code" value="[INSERT QR CODE HERE]" className="flex-1" />
+                  <QRPlaceholder
+                    value={contact.social.youtube || contact.website || contact.googleMaps}
+                    label="NextIQ QR"
+                    size={112}
+                  />
                 </div>
               </div>
             </div>
