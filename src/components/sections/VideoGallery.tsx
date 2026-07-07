@@ -25,9 +25,9 @@ export async function VideoGallery() {
                 className="overflow-hidden rounded-2xl border border-beige-dark bg-beige/30 shadow-sm"
               >
                 <ContentMedia
-                  value={video.videoFolder || video.thumbnail}
+                  value={video.thumbnail}
                   label={`[${video.title}]`}
-                  path={`${base}.videoFolder`}
+                  path={`${base}.thumbnail`}
                   aspect="video"
                   className="rounded-none border-0 border-b border-beige-dark"
                 />

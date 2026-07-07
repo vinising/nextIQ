@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { partnerCategories } from "@/lib/content";
 
@@ -14,14 +15,33 @@ export function Partners() {
         <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {partnerCategories.map((cat) => (
             <div
-              key={cat}
-              className="flex items-center justify-center rounded-xl border border-beige-dark bg-white p-6 text-center shadow-sm"
+              key={cat.label}
+              className="rounded-xl border border-beige-dark bg-white p-6 shadow-sm"
             >
-              <div>
-                <p className="font-medium text-foreground">{cat}</p>
-                <p className="mt-2 text-xs italic text-gold">
-                  [INSERT PARTNER LOGOS HERE]
-                </p>
+              <div className="space-y-4 text-center">
+                <p className="font-medium text-foreground">{cat.label}</p>
+                {cat.logos?.length ? (
+                  <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-2 xl:grid-cols-3">
+                    {cat.logos.map((logo) => (
+                      <div
+                        key={logo}
+                        className="mx-auto flex h-16 items-center justify-center rounded-2xl bg-beige/70 px-3 py-2"
+                      >
+                        <Image
+                          src={logo}
+                          alt={`${cat.label} partner logo`}
+                          width={160}
+                          height={56}
+                          className="h-full w-full object-contain"
+                        />
+                      </div>
+                    ))}
+                  </div>
+                ) : (
+                  <p className="mt-2 text-xs italic text-gold">
+                    [INSERT PARTNER LOGOS HERE]
+                  </p>
+                )}
               </div>
             </div>
           ))}

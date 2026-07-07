@@ -24,7 +24,7 @@ Open [http://localhost:3000](http://localhost:3000)
 
 ## Updating content
 
-Edit JSON files in `content/`:
+Edit JSON files in `content/`:![alt text](image.png)
 
 - `site.json` — company info, directors, contact placeholders
 - `portfolio.json` — project photo placeholders

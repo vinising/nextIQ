@@ -17,13 +17,13 @@ export async function getDeckSlides(): Promise<DeckSlide[]> {
     number: 1,
     title: "NextIQ Interiors Pvt. Ltd.",
     subtitle: site.tagline,
-    body: "Premium Interior Design & Turnkey Execution | Bengaluru\n\nDESIGN | EXECUTE | ELEVATE",
+    body: `Premium Interior Design & Turnkey Execution\n\nRegistered in ${site.registered?.state ?? "Odisha"}. Offices in Satya Vihar, Bhubaneswar and Bengaluru.\n\n${site.brandLine}`,
     cta: "Book a Free Design Consultation",
   },
   {
     number: 2,
     title: "About NextIQ Interiors",
-    body: "Bengaluru-based interior design and turnkey execution firm. We combine thoughtful design, meticulous planning, and professional on-site delivery under one accountable team.",
+    body: `Design and turnkey execution firm registered in ${site.registered?.state ?? "Odisha"}. We operate from our principal design office in Satya Vihar, Bhubaneswar and a secondary office in Bengaluru. We combine thoughtful design, meticulous planning, and professional on-site delivery under one accountable team.`,
     bullets: [
       "Design + turnkey execution under one roof",
       "Project delivery with transparent schedules and budgets",
@@ -162,6 +162,8 @@ export async function getDeckSlides(): Promise<DeckSlide[]> {
     bullets: [
       `${site.address.line1}, ${site.address.line2}`,
       `${site.address.city}, ${site.address.state}`,
+      `${site.address2.line1}, ${site.address2.line2}`,
+      `${site.address2.city}, ${site.address2.state}`,
       `Call Priyanka: ${site.directors[0].phoneDisplay}`,
       `Call Shweta: ${site.directors[1].phoneDisplay}`,
     ],

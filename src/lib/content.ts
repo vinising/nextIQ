@@ -80,12 +80,52 @@ export const whyChoose = [
 ];
 
 export const partnerCategories = [
-  "Premium Laminates & Veneers",
-  "Modular Kitchen Systems",
-  "Lighting & Electrical",
-  "Flooring & Tiles",
-  "Sanitary & Hardware",
-  "Furniture & Upholstery",
+  {
+    label: "Premium Laminates & Veneers",
+    logos: [
+      "/partners/greenlam.svg",
+      "/partners/formica.svg",
+      "/partners/merino.svg",
+      "/partners/century-laminates.svg",
+    ],
+  },
+  {
+    label: "Modular Kitchen Systems",
+    logos: ["/partners/khidki.svg"],
+  },
+  {
+    label: "Lighting & Electrical",
+    logos: [
+      "/partners/wipro.svg",
+      "/partners/havells.svg",
+      "/partners/schneider-electric.svg",
+      "/partners/orient-electric.svg",
+    ],
+  },
+  {
+    label: "Flooring & Tiles",
+    logos: [
+      "/partners/kajaria.svg",
+      "/partners/somany.svg",
+      "/partners/agl.svg",
+      "/partners/johnson.svg",
+      "/partners/nitco.svg",
+    ],
+  },
+  {
+    label: "Sanitary & Hardware",
+    logos: ["/partners/supreme.svg", "/partners/astral-pipes.svg"],
+  },
+  {
+    label: "Furniture & Upholstery",
+    logos: [
+      "/partners/homecentre.svg",
+      "/partners/urban-ladder.svg",
+      "/partners/fabfurnish.svg",
+      "/partners/evok.svg",
+      "/partners/durian.png",
+    ],
+  },
 ];
 
 export const navLinks = [

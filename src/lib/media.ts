@@ -12,18 +12,23 @@ export function getMediaUrl(value: string): string | null {
 }
 
 export function isImagePath(value: string): boolean {
-  return /\.(jpe?g|png|gif|webp|avif|svg)$/i.test(value);
+  if (!value) return false;
+  const p = value.split("?")[0];
+  return /\.(jpe?g|png|gif|webp|avif|svg)$/i.test(p);
 }
 
 export function isVideoPath(value: string): boolean {
-  return /\.(mp4|webm|mov|m4v)$/i.test(value);
+  if (!value) return false;
+  const p = value.split("?")[0];
+  return /\.(mp4|webm|mov|m4v)$/i.test(p);
 }
 
 /** True when value is an upload directory path (not a single file). */
 export function isUploadDirectory(value: string): boolean {
   if (!value || isPlaceholder(value)) return false;
-  if (value.endsWith("/")) return true;
-  if (value.startsWith("/uploads/") && !isImagePath(value) && !isVideoPath(value)) return true;
+  const p = value.split("?")[0];
+  if (p.endsWith("/")) return true;
+  if (p.startsWith("/uploads/") && !isImagePath(p) && !isVideoPath(p)) return true;
   return false;
 }
 

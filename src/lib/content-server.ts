@@ -1,5 +1,7 @@
 import "server-only";
 
+import fs from "fs";
+import path from "path";
 import type site from "../../content/site.json";
 import type services from "../../content/services.json";
 import type portfolio from "../../content/portfolio.json";
@@ -28,7 +30,29 @@ export async function getPortfolio(): Promise<PortfolioData> {
 }
 
 export async function getVideos(): Promise<VideosData> {
-  return readContentFile<VideosData>("videos");
+  const data = await readContentFile<VideosData>("videos");
+
+  try {
+    const publicDir = path.join(process.cwd(), "public");
+    for (const v of (data as unknown as { videos: Array<Record<string, any>> }).videos ?? []) {
+      const thumb = v.thumbnail;
+      if (typeof thumb === "string" && thumb.startsWith("/uploads/")) {
+        const filePath = path.join(publicDir, thumb.replace(/^\//, ""));
+        try {
+          const stat = fs.statSync(filePath);
+          const mtime = Math.floor((stat.mtimeMs || stat.mtime.getTime()) || 0);
+          // Append cache-busting query so overwritten files show immediately
+          v.thumbnail = `${thumb}?v=${mtime}`;
+        } catch {
+          // file not found or inaccessible — leave original thumbnail
+        }
+      }
+    }
+  } catch {
+    // ignore errors here — return content as-is
+  }
+
+  return data;
 }
 
 export async function getTestimonials(): Promise<TestimonialsData> {

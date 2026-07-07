@@ -11,6 +11,17 @@
     "state": "Karnataka",
     "country": "India"
   },
+  "address2": {
+    "line1": "Satya Vihar",
+    "line2": "Near Sahidnagar, Bhubaneswar",
+    "city": "Bhubaneswar",
+    "state": "Odisha",
+    "country": "India"
+  },
+  "registered": {
+    "state": "Odisha",
+    "entity": "NextIQ Interiors Pvt. Ltd."
+  },
   "directors": [
     {
       "name": "Priyanka Bhuyan",
@@ -31,13 +42,13 @@
   ],
   "contact": {
     "email": "support@nextiqinteriors.com",
-    "website": "[INSERT WEBSITE URL HERE]",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Unit+101+Oxford+Towers+139%2F88+HAL+Old+Airport+Road+Kodihalli+Bengaluru+Karnataka+India",
+    "website": "https://www.nextiqinteriors.com",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=NextIQ+Interiors",
     "social": {
-      "instagram": "https://www.instagram.com/kutumbinteriors?igsh=MWIwb2hmMmhuejV0cA==",
-      "facebook": "https://www.facebook.com/profile.php?id=61580433454013",
-      "linkedin": "https://www.linkedin.com/company/nextiq-interiors/",
-      "youtube": "https://youtube.com/@nextiq_interiors?si=-ocJ7nI-Hf7_1YHl"
+      "instagram": "https://www.instagram.com/nextiq_interiors",
+      "facebook": "https://www.facebook.com/nextiqinteriors",
+      "linkedin": "https://www.linkedin.com/company/nextiq-interiors",
+      "youtube": "https://www.youtube.com/@nextiq_interiors"
     }
   },
   "closingStatement": "Let's Design Something Extraordinary Together."
