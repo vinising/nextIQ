@@ -21,11 +21,11 @@ export function Partners() {
               <div className="space-y-4 text-center">
                 <p className="font-medium text-foreground">{cat.label}</p>
                 {cat.logos?.length ? (
-                  <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-2 xl:grid-cols-3">
+                  <div className="grid grid-cols-2 gap-3 sm:grid-cols-2 lg:grid-cols-2 xl:grid-cols-3">
                     {cat.logos.map((logo) => (
                       <div
                         key={logo}
-                        className="mx-auto flex h-16 items-center justify-center rounded-2xl bg-beige/70 px-3 py-2"
+                        className="mx-auto flex h-12 md:h-16 items-center justify-center rounded-2xl bg-beige/70 px-3 py-2"
                       >
                         <Image
                           src={logo}
